@@ -34,5 +34,3 @@ reescribir** los hechos, reglas y predicados que implementan la lógica del sist
 
 El autor conoce el funcionamiento del código y puede explicar y modificar en vivo cualquiera de
 las reglas o hechos si la profesora lo solicita durante la presentación.
-
-> La versión firmada de esta declaración se entrega junto con la portada del proyecto.
