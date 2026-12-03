@@ -16,3 +16,6 @@ datos/*.json
 # Editores
 .vscode/
 .idea/
+
+# La presentación lleva datos personales: se entrega aparte, no al repo público
+presentacion-sistema-experto.pptx
